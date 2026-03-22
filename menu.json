@@ -1,0 +1,10 @@
+{
+  "menu": [
+    { "id": 1, "nombre": "Inicio", "padre": null },
+    { "id": 2, "nombre": "Servicios", "padre": null },
+    { "id": 3, "nombre": "Historia", "padre": null },
+    { "id": 4, "nombre": "Contacto", "padre": null },
+    { "id": 5, "nombre": "Web", "padre": 2 },
+    { "id": 6, "nombre": "Movil", "padre": 2 }
+  ]
+}

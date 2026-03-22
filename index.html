@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Menu Profesional</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2>Menu Dinamico</h2>
+
+<nav id="menu"></nav>
+
+<div class="form-container">
+    <h3>Agregar opcion</h3>
+    <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+
+        <select id="padre">
+            <option value="">Menu principal</option>
+        </select>
+
+        <button type="submit">Agregar</button>
+    </form>
+</div>
+
+<!-- ELIMINAR -->
+<div class="form-container">
+    <h3>Eliminar opcion</h3>
+    <form id="formEliminar">
+
+        <select id="opcionEliminar">
+            <option value="">Seleccione opcion</option>
+        </select>
+
+        <button type="submit">Eliminar</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
